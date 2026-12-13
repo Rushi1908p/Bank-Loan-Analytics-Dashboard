@@ -44,9 +44,9 @@ Documentation/
 README.md
 ## Dashboard Preview
 ### Summary Dashboard
-![Summary Dashboard](Images/Summary-dashboard.png)
+![Summary Dashboard](Summary-dashboard.png)
 ### Overview Dashboard
-![Overview Dashboard](Images/Overview-dashboard.png)
+![Overview Dashboard](Overview-dashboard.png)
 ---
 ##Key Insights
 -Majority of loans are categorized as good loans.
